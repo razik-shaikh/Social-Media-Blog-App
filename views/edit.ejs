@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <div class="w-full min-h-screen bg-zinc-900 text-white p-12">
+        <h3 class="text-3xl">You Can Edit, <%= user.username %>
+        </h3>
+
+        <form method="post" action="/update/<%=post._id%>" class="mt-4">
+            <input type="text" placeholder="Enter your heading"
+                class="p-2 w-1/3 border-zinc-600 bg-transparent border-2 block rounded-md">
+            <textarea name="content"
+                class="mt-4 border-zinc-600 w-1/3 p-6 resize-none bg-transparent border-2 block rounded-md outline-none "
+                name="" id="" placeholder="Write your thought here"><%=post.content%></textarea>
+            <input type="submit" value="Update Post" placeholder="Update Your Post" class="text-black bg-yellow-400 rounded-md p-2 w-1/5 mt-4" >
+        </form>
+
+
+    </div>
+    </div>
+    </div>
+</body>
+
+</html>
